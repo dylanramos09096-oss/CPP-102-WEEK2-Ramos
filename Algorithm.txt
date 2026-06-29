@@ -1,0 +1,23 @@
+1. Add two numbers
+Step 1: Start.
+Step 2: Ask the user to enter the first number. Store it as num1.
+Step 3: Ask the user to enter the second number. Store it as num2.
+Step 4: Complete sum = num1 + num2.
+Step 5: Display sum.
+Step 6: End.
+
+2. Determine if a student passed or failed
+Step 1: Start.
+Step 2: Ask the user to enter the grade. Store it as grade.
+Step 3: Check if grade is 60 or above.
+Stpe 4: If yes, display "Passed".
+Step 5: If no, display "Failed".
+Step 6: End.
+
+3. Determine if number is positive or negative
+Step 1: Start.
+Step 2: Ask the user to enter a number. Store it as number.
+Step 3: Check if number is greater than or equal to 0.
+Step 4: If yes, display "Positive".
+Step 5: If no, display "Negative".
+Step 6: End.

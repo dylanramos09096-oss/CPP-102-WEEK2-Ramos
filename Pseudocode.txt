@@ -1,0 +1,27 @@
+1. Add two numbers
+START
+INPUT num1
+INPUT num2
+PROCESS sum = num1 + num2
+DISPLAY sum
+END
+
+2. Determine if a student passed or failed
+START
+INPUT grade
+IF grade >= 60 THEN 
+    DISPLAY "Passed"
+ELSE
+    DISPLAY "Failed"
+END IF 
+END
+
+3. Determine if number is positive or negative
+START
+INPUT number
+IF number >= 0 THEN
+    DISPLAY "Positive"
+ELSE
+    DISPLAY "Negative"
+END IF
+END    
